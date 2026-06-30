@@ -1,0 +1,183 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e9f0f4 !important; /* Light blue-gray background */
+}
+
+/* Flexbox base framework forcing footer to stay at bottom */
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NEW: Black Navigation Menu Styling with White Text */
+.black-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000 !important;
+  padding: 1rem 2rem;
+  width: 100%;
+}
+
+.nav-logo {
+  color: #ffffff !important;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: #ffffff !important;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Dark black header title banner below navbar */
+.simple-header {
+  background-color: #000000 !important; 
+  padding: 1.25rem;
+  text-align: center;
+  width: 100%;
+  border-top: 1px solid #333333; /* Adds subtle separation line */
+}
+
+.simple-header h1 {
+  color: #ffffff !important;
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
+/* Page body placement layout framework */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  width: 100%;
+}
+
+/* Central White Form Container Card Layout */
+.form-card {
+  background-color: #ffffff !important;
+  padding: 2.5rem;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 520px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.form-card h2 {
+  color: #000000 !important;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.form-subtitle {
+  color: #555555 !important;
+  text-align: center;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+/* Vertical Stacking Form Configurations */
+.input-group {
+  margin-bottom: 1.5rem;
+  display: block; 
+  width: 100%;
+}
+
+.input-group label {
+  display: block; 
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #000000 !important;
+  text-align: left;
+}
+
+/* Input Fields Box Layout */
+.input-group input,
+.input-group select {
+  display: block;
+  width: 100% !important;              
+  padding: 0.75rem;
+  border: 1px solid #000000 !important; /* Thick pure solid black borders */
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #ffffff !important; /* Strips browser dark mode overrides */
+  color: #000000 !important;            /* Pure black text for what you type */
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #3182ce !important;
+}
+
+/* Full Width Submit Button Styling rules */
+.submit-btn {
+  display: block;
+  width: 100% !important;
+  padding: 0.85rem;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.submit-btn:hover {
+  background-color: #444444 !important;
+}
+
+/* Green form cleared notification alert notice popups block layout style */
+.success-alert {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1px solid #bbf7d0;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+/* NEW: Solid Black Bottom Footer Area */
+.black-footer {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.85rem;
+  width: 100%;
+}
+
+.footer-quote {
+  font-style: italic;
+  margin-top: 0.4rem;
+  color: #cccccc !important; /* Slightly lighter white for the quote text */
+}
